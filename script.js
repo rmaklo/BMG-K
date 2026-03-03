@@ -14,25 +14,25 @@ const zones = [
         id: 'texte1',
         x: 654,  // Position X depuis Figma
         y: 403,  // Position Y depuis Figma
-        style: 'P2'
+        style: 'P1'
     },
     {
         id: 'texte2',
         x: 70,
         y: 498,
-        style: 'P1'
+        style: 'P2'
     },
     {
         id: 'texte3',
         x: 278,
         y: 532,
-        style: 'P1'
+        style: 'P2'
     },
     {
         id: 'texte4',
         x: 70,
         y: 668,
-        style: 'P1'
+        style: 'P2'
     }//,
     //{
         //id: 'texte5',
@@ -62,16 +62,16 @@ img.onerror = function() {
 
 // Fonction pour appliquer les styles de texte
 function appliquerStyle(ctx, style) {
-    // Style P1 : Blanc 28px
+    // Style P1 : Blanc 27px
     if (style === 'P1') {
         ctx.font = '27px Inter';
         ctx.fillStyle = 'white';
         ctx.textBaseline = 'top'; // Pour matcher les coordonnées Figma
     } 
-    // Style P2 : Gris 23px
+    // Style P2 : Noir 27px
     else if (style === 'P2') {
-        ctx.font = '23px Inter';
-        ctx.fillStyle = '#929197';
+        ctx.font = '27px Inter';
+        ctx.fillStyle = '#010103';
         ctx.textBaseline = 'top'; // Pour matcher les coordonnées Figma
     }
 }
