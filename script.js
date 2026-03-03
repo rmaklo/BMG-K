@@ -12,40 +12,40 @@ img.src = 'template-sms.png'; // 👈 CHANGE LE NOM DE TON IMAGE ICI
 const zones = [
     {
         id: 'texte1',
-        x: 332,  // Position X depuis Figma
-        y: 393,  // Position Y depuis Figma
+        x: 654,  // Position X depuis Figma
+        y: 403,  // Position Y depuis Figma
         style: 'P2'
     },
     {
         id: 'texte2',
-        x: 662,
-        y: 455,
+        x: 70,
+        y: 498,
         style: 'P1'
     },
     {
         id: 'texte3',
-        x: 396,
-        y: 549,
+        x: 278,
+        y: 532,
         style: 'P1'
     },
     {
         id: 'texte4',
-        x: 106,
-        y: 686,
+        x: 70,
+        y: 668,
         style: 'P1'
-    },
-    {
-        id: 'texte5',
-        x: 294,
-        y: 686,
-        style: 'P1'
-    },
-    {
-        id: 'texte6',
-        x: 396,
-        y: 686,
-        style: 'P1'
-    }
+    }//,
+    //{
+        //id: 'texte5',
+        //x: 294,
+        //y: 686,
+        //style: 'P1'
+    //},
+    //{
+        //id: 'texte6',
+        //x: 396,
+        //y: 686,
+        //style: 'P1'
+    //}
 ];
 
 // Quand l'image est chargée
